@@ -1,5 +1,7 @@
 # SMC-PAD × Home Assistant
 
+**日本語** | [English](README.en.md)
+
 Bluetooth MIDI パッド **M-VAVE SMC-PAD** を、Home Assistant の物理リモコンにします。
 
 - 16 パッド × 2 ページ = 32 ボタン、8 ノブ × 2 バンク = 16 ノブ
